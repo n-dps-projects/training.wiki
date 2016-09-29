@@ -1,2 +1,2 @@
-Welcome on my training wiki.
+http://images.google.fr/imgres?imgurl=http%3A%2F%2Fstartupbros.com%2Fwp-content%2Fuploads%2F2015%2F12%2Finternal-guidance-system.jpg&imgrefurl=http%3A%2F%2Fstartupbros.com%2Fhow-elite-entrepreneurs-do-more-with-less-time-3-science-backed-brain-hacks-you-can-start-using-today%2F&h=298&w=530&tbnid=etNHdLXKhGoNBM%3A&docid=z08WLzUIak6HJM&ei=fIftV82yF8a6adqpiIAL&tbm=isch&client=ubuntu&iact=rc&uact=3&dur=3145&page=5&start=89&ndsp=21&ved=0ahUKEwjN4ObEwrXPAhVGXRoKHdoUArA4ZBAzCAooCDAI&bih=604&biw=1280)
 
