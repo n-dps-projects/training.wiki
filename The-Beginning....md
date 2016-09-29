@@ -1,3 +1,0 @@
-# Wiki Training on Java EE EJB JTA and REST apps and more ...
-
-![](https://pixabay.com/static/uploads/photo/2015/11/15/08/34/binary-1044145_960_720.jpg)
